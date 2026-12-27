@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "app": "fatiaoshu",
+  "version": "2026-12-19",
+  "cases_version": "2026-12-26.2",
+  "published_at": "2026-12-27T12:31:31+08:00",
+  "notes": "离线法规快照 2026-12-19；重要案例数据版本 2026-12-26.2。导入只替换法规库和重要案例库，不会清除收藏、阅读历史和搜索历史。",
+  "package": {
+    "name": "fatiaoshu-update-2026-12-19-cases-2026-12-26.2.zip",
+    "url": "https://github.com/daijinzhao12/fatiaoshu-updates/releases/latest/download/fatiaoshu-update-2026-12-19-cases-2026-12-26.2.zip",
+    "size": 34765898,
+    "sha256": "af31d02acf29614565cb74779b9271322b82527f99e03afbc365c5b9168730bd"
+  }
+}
